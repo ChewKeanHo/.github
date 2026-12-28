@@ -2188,10 +2188,10 @@ emphasis on process optimization and resource management.
   biodata.* |
   [Internal (Private URL)](/ChewKeanHo/research-the-allium-cepa) |
   [Workspace (Private URL)](/ChewKeanHo/workspaces-research-the-allium-cepa)
-* **Monochoria Hastata** - *A continuous research for compiling an claimed
+* **Monochoria Vaginalis** - *A continuous research for compiling an claimed
   edible water-based plant biodata.* |
-  [Internal (Private URL)](/ChewKeanHo/research-monochoria-hastata) |
-  [Workspace (Private URL)](/ChewKeanHo/workspaces-research-monochoria-hastata)
+  [Internal (Private URL)](/ChewKeanHo/research-monochoria-vaginalis) |
+  [Workspace (Private URL)](/ChewKeanHo/workspaces-research-monochoria-vaginalis)
 * **Trichopodus Trichopterus** - *A continuous research for compiling
   Three Spot Gourami fish biodata.* |
   [Internal (Private URL)](/ChewKeanHo/research-trichopodus-trichopterus) |
